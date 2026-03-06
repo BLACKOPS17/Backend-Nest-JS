@@ -2,8 +2,7 @@ import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { UsersModule } from './users/users.module';
 import { User } from './users/user.entity';
-import { PostsModule } from './posts/posts.module';
-import { Post } from './posts/post.entity';
+
 
 
 
@@ -16,12 +15,11 @@ import { Post } from './posts/post.entity';
       username: 'postgres',
       password: 'keerthihack000',
       database: 'blog_d',
-      entities: [User,Post],
+      entities: [User],
       synchronize: true,
     }),
     UsersModule,
-    PostsModule,
   ],
-  
+
 })
-export class AppModule {}
+export class AppModule { }
